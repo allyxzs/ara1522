@@ -1,0 +1,36 @@
+{
+  "rules": [
+    {
+      "topic": "noise",
+      "fine": 300,
+      "warnings_before_fine": 1,
+      "severity": 3
+    },
+    {
+      "topic": "parking",
+      "fine": 200,
+      "warnings_before_fine": 0,
+      "severity": 2
+    },
+    {
+      "topic": "pets",
+      "fine": 150,
+      "warnings_before_fine": 2,
+      "severity": 1
+    }
+  ],
+  "incidents": [
+    {
+      "topic": "noise",
+      "count": 2
+    },
+    {
+      "topic": "parking",
+      "count": 1
+    },
+    {
+      "topic": "pool",
+      "count": 3
+    }
+  ]
+}
